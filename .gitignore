@@ -1,5 +1,5 @@
 # AoC-related
-inputs/*.txt
+/**/inputs/*.txt
 
 # Nodejs
 node_modules/
