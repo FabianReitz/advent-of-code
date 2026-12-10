@@ -26,6 +26,9 @@ for (const part of ['1', '2']) {
   const start = performance.now();
   const result = fn(input);
   console.log(
-    `Part ${part}: ${result}  (${(performance.now() - start).toFixed(2)} ms)`,
+    `
+Part ${part}: ${result}  (${(performance.now() - start).toFixed(2)} ms)
+=======
+`,
   );
 }
