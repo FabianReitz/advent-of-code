@@ -16,7 +16,7 @@ if (!day) {
 }
 
 const solution = await import(`./days/${day}/index.ts`);
-const input = await readFile(`inputs/${day}.txt`);
+const input = await readFile(`inputs/${day}.txt`, 'utf8');
 
 for (const part of ['1', '2']) {
   if (values.part && values.part !== part) continue;
