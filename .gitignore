@@ -1,0 +1,6 @@
+# AoC-related
+inputs/*.txt
+
+# Nodejs
+node_modules/
+dist/

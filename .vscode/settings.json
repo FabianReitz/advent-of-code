@@ -1,0 +1,5 @@
+{
+  // No AI/inline ghost-text completions in this repo
+  "editor.inlineSuggest.enabled": false,
+  "github.copilot.enable": { "*": false }
+}
